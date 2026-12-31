@@ -1,0 +1,61 @@
+order_id,customer_id,customer_name,customer_tier,order_date,promised_delivery_date,origin,destination,carrier,contracted_rate,shipment_status
+ORD-0001,C04,Customer 04,Enterprise,12/12/2026,2026-12-17,Dallas,Denver,DHL,"$1,526.00",Delivered
+ORD-0002,C09,Customer 09,Standard,26/11/2026,2026-12-01,Newark,Denver,FEDX,$508.00,Delivered
+ORD-0003,C03,Customer 03,Enterprise,02/12/2026,2026-12-07,Chicago,Miami,UPSN,"$1,538.00",Delivered
+ORD-0004,C07,Customer 07,Standard,25/11/2026,2026-11-30,Newark,Seattle,UPSN,$911.00,Delivered
+ORD-0005,C05,Customer 05,Standard,09/12/2026,14/12/2026,Newark,Seattle,FEDX,"$1,956.00",Delivered
+ORD-0006,C07,Customer 07,Standard,07/12/2026,12/12/2026,Newark,Denver,FEDX,"$2,293.00",Delivered
+ORD-0007,C10,Customer 10,Standard,10/12/2026,"Dec 15, 2026",Chicago,Miami,BLUD,"$1,264.00",InTransit
+ORD-0008,C12,Customer 12,Standard,05/12/2026,"Dec 10, 2026",Chicago,Denver,FEDX,"$1,476.00",Delivered
+ORD-0009,C11,Customer 11,Standard,08/12/2026,13/12/2026,Newark,Miami,DHL,"$1,055.00",Delivered
+ORD-0010,C05,Customer 05,Standard,02/12/2026,07/12/2026,Dallas,Seattle,BLUD,$856.00,Delivered
+ORD-0011,C10,Customer 10,Standard,07/12/2026,12/12/2026,Chicago,Miami,BLUD,$402.00,Delivered
+ORD-0012,C02,Customer 02,Enterprise,10/12/2026,"Dec 15, 2026",Dallas,Miami,DHL,"$2,390.00",Cancelled
+ORD-0013,C04,Customer 04,Enterprise,26/11/2026,"Dec 01, 2026",Newark,Denver,BLUD,"$2,133.00",Delivered
+ORD-0014,C06,Customer 06,Standard,05/12/2026,2026-12-10,Newark,Denver,FEDX,$662.00,InTransit
+ORD-0015,C06,Customer 06,Standard,10/12/2026,2026-12-15,Newark,Miami,FEDX,$528.00,Delivered
+ORD-0016,C02,Customer 02,Enterprise,06/12/2026,"Dec 11, 2026",Chicago,Seattle,UPSN,$786.00,Delivered
+ORD-0017,C04,Customer 04,Enterprise,09/12/2026,2026-12-14,Newark,Seattle,BLUD,"$1,418.00",Delivered
+ORD-0018,C01,Customer 01,Enterprise,25/11/2026,"Nov 30, 2026",Newark,Miami,UPSN,$801.00,Delivered
+ORD-0019,C07,Customer 07,Standard,11/12/2026,2026-12-16,Chicago,Seattle,UPSN,"$1,074.00",Delivered
+ORD-0020,C12,Customer 12,Standard,11/12/2026,16/12/2026,Dallas,Miami,FEDX,$649.00,Delivered
+ORD-0021,C02,Customer 02,Enterprise,05/12/2026,"Dec 10, 2026",Dallas,Denver,DHL,"$2,053.00",InTransit
+ORD-0022,C05,Customer 05,Standard,02/12/2026,07/12/2026,Dallas,Denver,FEDX,"$1,377.00",Delivered
+ORD-0023,C09,Customer 09,Standard,10/12/2026,15/12/2026,Dallas,Seattle,DHL,"$1,273.00",Delivered
+ORD-0024,C11,Customer 11,Standard,25/11/2026,2026-11-30,Dallas,Seattle,DHL,"$1,626.00",Cancelled
+ORD-0025,C10,Customer 10,Standard,04/12/2026,2026-12-09,Newark,Seattle,FEDX,"$1,554.00",Delivered
+ORD-0026,C06,Customer 06,Standard,11/12/2026,2026-12-16,Newark,Seattle,BLUD,$414.00,Delivered
+ORD-0027,C07,Customer 07,Standard,01/12/2026,2026-12-06,Dallas,Seattle,DHL,"$1,006.00",Delivered
+ORD-0028,C03,Customer 03,Enterprise,08/12/2026,2026-12-13,Chicago,Miami,UPSN,"$1,369.00",InTransit
+ORD-0029,C01,Customer 01,Enterprise,09/12/2026,14/12/2026,Dallas,Miami,FEDX,"$1,966.00",Delivered
+ORD-0030,C02,Customer 02,Enterprise,02/12/2026,07/12/2026,Chicago,Denver,UPSN,"$1,541.00",Delivered
+ORD-0031,C06,Customer 06,Standard,09/12/2026,"Dec 14, 2026",Chicago,Seattle,DHL,"$2,179.00",Delivered
+ORD-0032,C06,Customer 06,Standard,26/11/2026,01/12/2026,Dallas,Denver,DHL,"$1,207.00",Delivered
+ORD-0033,C04,Customer 04,Enterprise,03/12/2026,08/12/2026,Newark,Seattle,UPSN,$921.00,Delivered
+ORD-0034,C08,Customer 08,Standard,29/11/2026,04/12/2026,Chicago,Denver,FEDX,"$1,719.00",Delivered
+ORD-0035,C04,Customer 04,Enterprise,03/12/2026,2026-12-08,Dallas,Miami,FEDX,"$1,320.00",InTransit
+ORD-0036,C07,Customer 07,Standard,30/11/2026,2026-12-05,Dallas,Denver,FEDX,"$2,424.00",Cancelled
+ORD-0037,C12,Customer 12,Standard,05/12/2026,"Dec 10, 2026",Chicago,Miami,UPSN,"$1,120.00",Delivered
+ORD-0038,C09,Customer 09,Standard,26/11/2026,01/12/2026,Dallas,Denver,UPSN,"$2,147.00",Delivered
+ORD-0039,C12,Customer 12,Standard,28/11/2026,03/12/2026,Dallas,Seattle,BLUD,$717.00,Delivered
+ORD-0040,C07,Customer 07,Standard,06/12/2026,11/12/2026,Chicago,Denver,FEDX,$663.00,Delivered
+ORD-0041,C06,Customer 06,Standard,27/11/2026,02/12/2026,Chicago,Seattle,UPSN,$424.00,Delivered
+ORD-0042,C11,Customer 11,Standard,30/11/2026,"Dec 05, 2026",Chicago,Denver,DHL,"$1,776.00",InTransit
+ORD-0043,C08,Customer 08,Standard,29/11/2026,2026-12-04,Dallas,Seattle,DHL,$955.00,Delivered
+ORD-0044,C02,Customer 02,Enterprise,29/11/2026,04/12/2026,Dallas,Denver,BLUD,"$1,433.00",Delivered
+ORD-0045,C01,Customer 01,Enterprise,05/12/2026,"Dec 10, 2026",Dallas,Miami,DHL,"$1,216.00",Delivered
+ORD-0046,C05,Customer 05,Standard,09/12/2026,2026-12-14,Newark,Miami,FEDX,"$1,070.00",Delivered
+ORD-0047,C06,Customer 06,Standard,09/12/2026,"Dec 14, 2026",Chicago,Denver,BLUD,$568.00,Delivered
+ORD-0048,C12,Customer 12,Standard,01/12/2026,2026-12-06,Chicago,Miami,UPSN,"$2,283.00",Cancelled
+ORD-0049,C12,Customer 12,Standard,28/11/2026,"Dec 03, 2026",Chicago,Seattle,UPSN,"$2,184.00",InTransit
+ORD-0050,C01,Customer 01,Enterprise,30/11/2026,05/12/2026,Chicago,Miami,UPSN,"$1,777.00",Delivered
+ORD-0051,C02,Customer 02,Enterprise,26/11/2026,2026-12-01,Newark,Seattle,DHL,"$1,182.00",Delivered
+ORD-0052,C12,Customer 12,Standard,05/12/2026,2026-12-10,Chicago,Denver,BLUD,"$2,056.00",Delivered
+ORD-0053,C05,Customer 05,Standard,04/12/2026,2026-12-09,Dallas,Denver,UPSN,"$1,655.00",Delivered
+ORD-0054,C02,Customer 02,Enterprise,26/11/2026,2026-12-01,Chicago,Miami,BLUD,"$1,559.00",Delivered
+ORD-0055,C02,Customer 02,Enterprise,08/12/2026,2026-12-13,Newark,Seattle,BLUD,"$2,410.00",Delivered
+ORD-0056,C02,Customer 02,Enterprise,27/11/2026,02/12/2026,Chicago,Miami,BLUD,$867.00,InTransit
+ORD-0057,C09,Customer 09,Standard,05/12/2026,10/12/2026,Newark,Denver,DHL,$885.00,Delivered
+ORD-0058,C11,Customer 11,Standard,09/12/2026,2026-12-14,Chicago,Denver,DHL,"$1,251.00",Delivered
+ORD-0059,C05,Customer 05,Standard,28/11/2026,2026-12-03,Dallas,Seattle,UPSN,"$2,324.00",Delivered
+ORD-0060,C11,Customer 11,Standard,25/11/2026,2026-11-30,Chicago,Miami,DHL,"$1,320.00",Cancelled
